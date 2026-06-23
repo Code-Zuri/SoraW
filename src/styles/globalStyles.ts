@@ -1,0 +1,2 @@
+import {StyleSheet} from 'react-native';import {colors} from './colors';
+export const globalStyles=StyleSheet.create({container:{flex:1,backgroundColor:colors.bg,padding:16},title:{fontSize:26,fontWeight:'300',color:colors.text,letterSpacing:-1},subtitle:{fontSize:12,color:colors.muted},card:{backgroundColor:colors.card,borderRadius:28,padding:18,borderWidth:1,borderColor:'#2d2d2d'},pill:{backgroundColor:colors.pill,borderRadius:10,paddingHorizontal:10,paddingVertical:5,alignSelf:'flex-start'}});
